@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Shaheya Restaurant</title>
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <nav class="sidebar">
+      <div class="logo">
+        <h2>Shaheya <span>RESTAURANT</span></h2>
+      </div>
+      <ul class="menu-items">
+        <li class="active"><i class="fas fa-home"></i> Home</li>
+       <a class="Menu" href="Menu.html"> <li><i class="Menu"></i> Menu</li></a> 
+       <a class="Menu" href="payment.html"><li><i class="payment way"></i>payment way</li></a> 
+       <a class="Menu" href="confirm.html"><li><i class=" contact us"></i> contact us</li></a>
+        <div class="menu-items" onclick="goToCart()">
+        <li> <i></i>my cart</li>
+        <div class="restaurant-video">
+  <video autoplay muted loop controls>
+    <source src="Shaheya-RESTAURANT.mp4" type="video/mp4">
+  </video>
+</div>
+</div>
+      </ul>
+    </nav>
+    <main>
+      <header>
+        <input type="search" placeholder="Search for dishes, cuisine" />
+        <div class="icons">
+          <div class="notifications">
+            <i class="fas fa-bell"></i>
+          </div>
+        </div>
+         <div class="header-right">
+    <button class="login-btn" onclick="window.location.href='login.html'">Login</button>
+    <button class="signup-btn" onclick="window.location.href='sign_up.html'">Sign Up</button>
+  </div>
+      </header>
+      <section class="banner">
+        <div class="banner-text">
+          <h1>Great food, <span>Unforgettable experience</span></h1>
+          <p>Discover flavors crafted with passion</p>
+          <button class="book-table">Book a Table →</button>
+        </div>
+      </section>
+      <section class="categories">
+        <h3>Explore Categories <a href="Menu.html">View All</a></h3>
+        <div class="category-items">
+          <div class="category-card">Appetizers</div>
+          <div class="category-card">Burgers</div>
+          <div class="category-card">Main Courses</div>
+          <div class="category-card">Drinks</div>
+          <div class="category-card">Desserts</div>
+          <div class="category-card">Salads</div>
+        </div>
+      </section>
+      <section class="most-popular">
+        <h3>Most Popular <a href="Menu.html">View All</a></h3>
+        <div class="popular-items">
+          <div class="item-card" data-name="Grilled Ribeye Steak" data-price="24.99" data-description="Juicy ribeye steak grilled to perfection with herbs and butter.">
+            <img src="photo-1551183053-bf91a1d81141.avif" alt="Grilled Ribeye Steak" />
+            <h4>Grilled Ribeye Steak</h4>
+            <span class="price">$240</span>
+            <button class="add-btn">+</button>
+          </div>
+          <div class="item-card" data-name="Classic Burger" data-price="12.99" data-description="Beef patty with cheddar cheese, lettuce, tomato, onion and our special sauce.">
+            <img src="photo-1568901346375-23c9450c58cd.avif" alt="Classic Burger" />
+            <h4>Classic Burger</h4>
+            <span class="price">$120</span>
+            <button class="add-btn">+</button>
+          </div>
+          <div class="item-card" data-name="Creamy Alfredo Pasta" data-price="14.99" data-description="Fettuccine pasta in a rich Alfredo sauce with parmesan.">
+            <img src="photo-1551183053-bf91a1d81141.avif" alt="Creamy Alfredo Pasta" />
+            <h4>Creamy Alfredo Pasta</h4>
+            <span class="price">$140</span>
+            <button class="add-btn">+</button>
+          </div>
+          <div class="item-card" data-name="Cheesecake" data-price="8.99" data-description="Creamy cheesecake with berry compote and fresh berries.">
+            <img src="C:\Users\kerol\Desktop\menu web\photo-1563805042-7684c019e1cb.avif" alt="Cheesecake" />
+            <h4>Cheesecake</h4>
+            <span class="price">$89</span>
+            <button class="add-btn">+</button>
+          </div>
+        </div>
+      </section>
+</div>
+</section>
+<script src="script.js"></script>
+    </main>
+</body>
+</html>

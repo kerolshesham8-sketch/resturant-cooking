@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Payment</title>
+  <link rel="stylesheet" href="payment.css">
+</head>
+<body>
+<div class="container">
+  <h2>Payment Method</h2>
+  <div class="methods">
+    <div class="method active" onclick="selectMethod(this, 'cash')">Cash</div>
+    <div class="method" onclick="selectMethod(this, 'card')">Card</div>
+    <div class="method" onclick="selectMethod(this, 'wallet')">Wallet</div>
+  </div>
+  <div id="cardSection">
+    <h2>Card Details</h2>
+    <input type="text" placeholder="Card Number">
+    <input type="text" placeholder="Card Holder Name">
+    <div class="row">
+      <input type="text" placeholder="MM/YY">
+      <input type="text" placeholder="CVV">
+    </div>
+  </div>
+  <h2>Order Summary</h2>
+  <div class="summary">
+    <p>Burger <span>$120</span></p>
+    <p>Cheesecake <span>$89</span></p>
+    <hr>
+    <p class="total">Total <span>$209</span></p>
+  </div>
+  <button>Confirm Payment</button>
+</div>
+<script src="payment.js"></script>
+</body>
+</html>

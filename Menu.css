@@ -1,0 +1,142 @@
+body{
+    background: linear-gradient(#2a2a2a, #1d1d1d);
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: aliceblue;
+    scroll-behavior: smooth;
+}
+.sec-order{
+    margin-left: 230px;
+}
+.sec-order h1{
+    letter-spacing: 2px;
+}
+.sec-order h2{
+    font-size: 20px;
+    color:#D8A060;
+    font-weight: 400;
+    word-spacing: 5px;
+}
+#Menu-bar{
+    margin: 0 200px 0 200px;
+    display: flex;
+    justify-content: space-around;
+}
+#Menu-bar a{
+    background:linear-gradient(#D8A060, #ac6c38);
+    color:aliceblue;
+    width: 250px;
+    height: 150px;
+    font-weight: 700;
+    padding: 10px 0 10px;
+    margin-top: 10px;
+    border-radius: 10px 10px 150px 150px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-decoration: none;
+    position: sticky;
+}
+
+#Menu-bar a:hover .pizzaImg{
+   animation: rotate 4s linear infinite;
+}
+@keyframes rotate{
+    from{
+        transform: rotate(0deg);
+    }
+    to{
+        transform: rotate(360deg);
+    }
+}
+
+#Menu-bar a:hover img{
+   animation: moveSide 0.8s linear infinite alternate;
+   position: relative;
+}
+@keyframes moveSide{
+    from{
+        top:-5px;
+    }
+    to{
+        top: 5px;
+    }
+}
+span{
+    display: none;
+    color:#D8A060;
+    margin-top: 20px;
+    padding: 5px;
+    border-radius: 10px;
+}
+a:hover span{
+    display: block;
+}
+
+#Menu-bar a:hover{
+    background: aliceblue;
+    color:#2a2a2a;
+    box-shadow: 0 0 60px #D8A060;
+    height: 200px;
+}
+.pizza-menu{
+    display: flex;
+    align-items: center;
+}
+table{
+    width: 1000px;
+    margin: auto;
+    padding-top: 100px;
+    border-spacing: 20px;
+}
+th{
+    font-size: 30px;
+    letter-spacing: 5px;
+}
+td{
+    padding: 20px;
+    text-align: center;
+}
+.dec{
+    text-align: center;
+    color: #817f7f;
+}
+
+td:hover{
+    background: linear-gradient(rgb(49, 52, 55), #e8dfd530) ;
+    border-radius: 30px;
+}
+td:hover h4{
+    color: #D8A060;
+}
+td:hover .pizzaImg{
+   animation: rotate 4s linear infinite;
+}
+@keyframes rotate{
+    from{
+        transform: rotate(0deg);
+    }
+    to{
+        transform: rotate(360deg);
+    }
+}
+td:hover img{
+   animation: moveSide 0.8s linear infinite alternate;
+   position: relative;
+}
+@keyframes moveSide{
+    from{
+        top:-10px;
+    }
+    to{
+        top: 10px;
+    }
+}
+#btn-blus{
+    background:linear-gradient(#D8A060, #ac6c38);
+    color: aliceblue;
+    border-radius: 5px;
+    width: 30px;
+    height: 30px;
+    font-size: large;
+    border: none;
+}
